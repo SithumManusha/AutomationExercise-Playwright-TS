@@ -1,0 +1,19 @@
+{
+  "defaultUser": {
+    "title": "Mr",
+    "firstName": "Sithum",
+    "lastName": "Manusha",
+    "company": "ITM UoM QA Labs",
+    "address": "No. 45, Galle Road",
+    "address2": "Suite 3B",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Toronto",
+    "zipcode": "M5V 2T6",
+    "mobileNumber": "+94712345678"
+  },
+  "invalidCredentials": {
+    "email": "invalid_unregistered_qa_user_999@test.com",
+    "password": "WrongPassword@123"
+  }
+}
