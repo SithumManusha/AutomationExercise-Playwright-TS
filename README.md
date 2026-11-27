@@ -5,6 +5,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-v5.0+-3178C6?logo=typescript)](https://www.typescriptlang.org/)
 [![Architecture](https://img.shields.io/badge/Pattern-Page%20Object%20Model%20(POM)-orange)](#architecture)
 
+<p align="center">
+  <img src="./playwright_demo_thumbnail.png" alt="Playwright E2E Test Execution Demo" width="850" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);" />
+</p>
+
 A comprehensive, industry-standard automated testing suite for [AutomationExercise.com](https://automationexercise.com) developed using **Playwright**, **TypeScript**, and the **Page Object Model (POM)** pattern.
 
 Designed and implemented by **Sithum Manusha** (B.Sc. (Hons) in Information Technology & Management Undergraduate, University of Moratuwa).
